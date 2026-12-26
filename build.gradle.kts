@@ -8,7 +8,7 @@ plugins {
 val omniGuiVersion = "0.21"
 
 group = "btcrenaud"
-version = "0.8"
+version = "0.9"
 
 base {
     archivesName.set("CorpseExtension")
@@ -40,7 +40,7 @@ dependencies {
     implementation("com.typewritermc:EntityExtension:0.9.0")
     implementation("com.typewritermc:QuestExtension:0.9.0")
     compileOnly("btcrenaud:Typewriter-OmniGUIExtension:v$omniGuiVersion@jar")
-    compileOnly("com.github.retrooper:packetevents-spigot:2.13.0")
+    compileOnly("com.github.retrooper:packetevents-spigot:2.15.1")
     compileOnly("com.github.Tofaa2.EntityLib:api:2.4.11")
     // Pure-logic tests only: paper-api is here for MiniMessage, no server is started.
     testImplementation("io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT")
@@ -57,7 +57,7 @@ typewriter {
         name = "Corpse"
         shortDescription = "Corpse system for TypeWriter"
         description = "Corpse extension providing corpse management for TypeWriter, allowing NPC death handling and corpse interactions."
-        engineVersion = "0.9.0-beta-177"
+        engineVersion = "0.9.0-beta-178"
         channel = com.typewritermc.moduleplugin.ReleaseChannel.BETA
         paper()
 

@@ -111,7 +111,7 @@ Default permission: `typewriter.corpse.admin`.
 
 | Requirement | Needed for |
 | :--- | :--- |
-| Typewriter `0.9.0-beta-177` on Paper | Engine |
+| Typewriter `0.9.0-beta-178` on Paper | Engine |
 | Basic Extension | Base entries |
 | Entity Extension | Model rendering and the player fallback |
 | Quest Extension | The recovery objective |
